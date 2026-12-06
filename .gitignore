@@ -1,0 +1,37 @@
+# Datasets & large model artifacts (Assignment Section 9: do not commit datasets or files > 50 MB)
+data/
+**/data/*.csv
+**/data/*.xlsx
+**/data/*.json
+**/data/*.parquet
+**/data/*.arrow
+**/data/*.zip
+**/data/*.jpg
+**/data/*.png
+**/data/*.txt
+!**/data/README.md
+
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.safetensors
+*.bin
+*.onnx
+*.ckpt
+
+# Virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.cache/
+*.log
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
